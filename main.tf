@@ -28,6 +28,7 @@ resource "aws_s3_bucket" "demo_bucket" {
   tags = {
     Environment = "Dev"
     Department  = "Engineering"
+    CostCenter = "1001"
   }
 }
 
